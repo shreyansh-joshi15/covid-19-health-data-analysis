@@ -35,12 +35,20 @@ Shreyansh Joshi
 
 B.Tech CSE Student | AI & ML Enthusiast
 
-Data Visualizations
+📊 Data Visualizations
 
-1.covid_analysis.png
+1. Scatter Plots
 
-2.covid_bar_charts.png
+"COVID Scatter Plots" (covid_scatter_plots.png)
 
-3.covid_heatmaps.png
+2. Heatmaps
 
-4.covid_scatter_plots.png
+"COVID Heatmaps" (covid_heatmaps.png)
+
+3. Bar Charts
+
+"COVID Bar Charts" (covid_bar_charts.png)
+
+4. Overall Analysis
+
+"COVID Analysis" (covid_analysis.png)
