@@ -39,16 +39,16 @@ B.Tech CSE Student | AI & ML Enthusiast
 
 1. Scatter Plots
 
-"COVID Scatter Plots" (covid_scatter_plots.png)
+"COVID Scatter Plots" (./covid_scatter_plots.png)
 
 2. Heatmaps
 
-"COVID Heatmaps" (covid_heatmaps.png)
+"COVID Heatmaps" (./covid_heatmaps.png)
 
 3. Bar Charts
 
-"COVID Bar Charts" (covid_bar_charts.png)
+"COVID Bar Charts" (./covid_bar_charts.png)
 
 4. Overall Analysis
 
-"COVID Analysis" (covid_analysis.png)
+"COVID Analysis" (./covid_analysis.png)
