@@ -43,4 +43,4 @@ Data Visualizations
 
 3.covid_heatmaps.png
 
-covid_scatter_plots.png
+4.covid_scatter_plots.png
