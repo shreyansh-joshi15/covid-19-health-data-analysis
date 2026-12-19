@@ -34,3 +34,13 @@ Author
 Shreyansh Joshi
 
 B.Tech CSE Student | AI & ML Enthusiast
+
+Data Visualizations
+
+1.covid_analysis.png
+
+2.covid_bar_charts.png
+
+3.covid_heatmaps.png
+
+covid_scatter_plots.png
